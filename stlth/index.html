@@ -92,7 +92,7 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="bar"><span><a href="../">HOME</a><span>/ STLTH://SAMPLER</span></span><span><a href="#video">VIDEO</a><a href="#news" class="newslink">IN DEVELOPMENT</a><a href="#shots">SCREENS</a><a href="#plans">PRO / SUB</a><a href="#howto">HOW TO</a><a href="manual.pdf">MANUAL</a><a href="#feedback">FEEDBACK</a><a href="privacy.html">PRIVACY</a></span></div>
+  <div class="bar"><span><a href="../">HOME</a><span>/ STLTH://SAMPLER</span></span><span><a href="#video">VIDEO</a><a href="#news" class="newslink">IN DEVELOPMENT</a><a href="#updates" class="newslink">LAST UPDATE</a><a href="#shots">SCREENS</a><a href="#plans">PRO / SUB</a><a href="#howto">HOW TO</a><a href="manual.pdf">MANUAL</a><a href="#feedback">FEEDBACK</a><a href="privacy.html">PRIVACY</a></span></div>
 
   <h1>STLTH</h1>
   <div class="sub">://SAMPLER &nbsp; SAY IT &quot;STEALTH&quot; &nbsp; A SMALL BUT POWERFUL TOOL TO MAKE MUSIC ON YOUR PHONE</div>
@@ -204,6 +204,11 @@
       <li><span class="n">PAD BANKS:</span> A B C D, 64 PADS (PRO / SUB)</li>
     </ul>
     <p id="newsfoot">THE PLUGINS: ALONE, OR ALL WITH SUB.</p>
+  </div>
+
+  <h2 id="updates">LAST UPDATE</h2>
+  <div class="box news" id="updates-box">
+    <p>WHAT CAME WITH THE LAST VERSIONS OF STLTH (THE SAME LIST AS SETTINGS &gt; NEWS &gt; LAST UPDATE IN THE APP).</p>
   </div>
 
   <h2 id="shots">SCREENS</h2>
@@ -331,6 +336,28 @@
     const body = text + "\n\n---\nSTLTH FEEDBACK (" + kind + ")\nPHONE AND ANDROID VERSION (FOR A BUG): ";
     location.href = "mailto:michele.bonomi00@gmail.com?subject=" + encodeURIComponent("STLTH " + kind) + "&body=" + encodeURIComponent(body);
   });
+
+  // LAST UPDATE: the same file the app reads (whatsnew.json: { "updates": [ { "version", "date", "lines" } ] }), newest first
+  fetch("whatsnew.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    const ups = d.updates || [];
+    if (!ups.length) return;
+    const box = document.getElementById("updates-box");
+    box.textContent = "";
+    const M = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+    for (const u of ups) {
+      const h = document.createElement("h3"), dt = /^\d{4}-\d{2}-\d{2}$/.test(u.date || "") ? " - " + (+u.date.slice(8, 10)) + " " + M[+u.date.slice(5, 7) - 1] + " " + u.date.slice(0, 4) : "";
+      h.textContent = "STLTH " + u.version + dt;
+      box.appendChild(h);
+      const ul = document.createElement("ul");
+      for (const l of (u.lines || [])) {
+        const li = document.createElement("li"), t = l.toUpperCase(), k = t.indexOf(":");
+        if (k > 0) { const n = document.createElement("span"); n.className = "n"; n.textContent = t.slice(0, k + 1); li.appendChild(n); li.appendChild(document.createTextNode(t.slice(k + 1))); }
+        else li.textContent = t;
+        ul.appendChild(li);
+      }
+      box.appendChild(ul);
+    }
+  }).catch(() => {});
 
   // NEWS: the same file the app reads (news.json); the list above stays if it can not be read
   fetch("news.json", { cache: "no-store" }).then(r => r.json()).then(d => {

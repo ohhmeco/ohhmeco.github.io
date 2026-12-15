@@ -1,0 +1,42 @@
+{
+  "updates": [
+    {
+      "version": "0.9.9",
+      "date": "2026-12-15",
+      "lines": [
+        "NEWS: SETTINGS > NEWS shows what is COMING NEXT and what came with the LAST UPDATE. After an update, the news once, at the start.",
+        "GIF SPEED: LOOK & FEEL > THUMBNAIL > GIF SPEED, a slider: slows your GIF down (100% = its own speed).",
+        "A CLEAN SCREEN: while your GIF plays, the bar on top of the screen (the name, S, D, -, ZOOM...) goes away; its space stays empty. A tap on the GIF = everything back."
+      ]
+    },
+    {
+      "version": "0.9.8",
+      "date": "2026-12-15",
+      "lines": [
+        "YOUR GIF ON THE SCREEN: LOOK & FEEL > THUMBNAIL > LOAD GIF. A GIF of yours becomes a scene of the TV, playing over the wave of the sample. FIT (its shape, in the middle), FILL (all the screen, the sides cut) or STRETCH; OPACITY (a slider: the wave shows through); COLOURS: THEME or ITS OWN. Free.",
+        "LOOK & FEEL IN TWO: THEMES (colours, the case, the keys, the boot) and THUMBNAIL (the screen on top: its scenes, your GIF, the S and D keys, two taps on the wave).",
+        "COMP SIDECHAIN: a \"-\" key on its left = the source before. A tap by mistake is undone with one tap."
+      ]
+    },
+    {
+      "version": "0.9.7",
+      "date": "2026-12-15",
+      "lines": [
+        "TAP THE TITLE: a tap on STLTH://... at the top = the screen saver at once. The music goes on; a tap brings you back.",
+        "CHIMES: the free instrument, in STORE > INSTRUMENTS.",
+        "PROJECTS STAY WHOLE: also after STLTH is installed again, a project opens as it was saved (before: only its sounds).",
+        "THE RIGHT VERSION NUMBER in the app."
+      ]
+    },
+    {
+      "version": "0.9.6",
+      "date": "2026-12-14",
+      "lines": [
+        "BLUETOOTH: while the sound goes to bluetooth headphones, their sign at the top left. A tap = the latency now and what helps.",
+        "SHIFT: lit and pressed only while the finger is on it.",
+        "LINK (SHIFT + STORE): 2 or more pads play together; play one, hear them all.",
+        "PADS 17-32: their notes in patterns and SONG stay on their pad when a project is opened again."
+      ]
+    }
+  ]
+}
