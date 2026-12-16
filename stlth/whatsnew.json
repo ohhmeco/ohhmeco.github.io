@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "version": "0.9.10",
+      "date": "2026-12-16",
+      "lines": [
+        "THE TV, ALL OVER: while a scene of the TV plays (your GIF too) it covers the whole screen, the place of the bar on top too.",
+        "ANIM OPACITY: LOOK & FEEL > THUMBNAIL, a slider for every scene and your GIF: less = the wave of the sample shows through it."
+      ]
+    },
+    {
       "version": "0.9.9",
       "date": "2026-12-15",
       "lines": [
