@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "version": "0.9.11",
+      "date": "2026-12-17",
+      "lines": [
+        "CHOKE IN PAT: pads on the same CHOKE stop each other also when a pattern plays them (an open hi-hat closed by the closed one), not only when you tap them.",
+        "LONG NOTES OVER THE PAGES: in STEP, drag a note to make it longer and hold the finger on the last column: the next page comes and the note goes on to its first cell, and on, page by page.",
+        "WARP: S E: STRETCH or TRIM. TRIM = S and E move along the audio (where the pad starts and ends). STRETCH = S and E are warp points: they stay on their sound and go to a beat of the grid, the audio up to the next marker stretches.",
+        "WARP: a marker next to S or E no longer takes the touch of S / E: low on the wave (the grips) = S / E, high (the flags) = the marker.",
+        "SHARED PROJECTS KEEP THEIR NAME: a project sent with SHARE PROJECT opens with the name it was given (WhatsApp renames the file: DOC-...).",
+        "WHERE IS MY EXPORT: when an export is done, the path as the FILES app shows it (INTERNAL STORAGE > DOCUMENTS > STLTH > EXPORTS), with SHOW (the folder in the files of the phone) and SHARE."
+      ]
+    },
+    {
       "version": "0.9.10",
       "date": "2026-12-16",
       "lines": [
