@@ -1,6 +1,20 @@
 {
   "updates": [
     {
+      "version": "0.9.12",
+      "date": "2026-12-17",
+      "lines": [
+        "WARP: E STAYS PUT: E is a point on the grid like S and the markers: a new marker before E, or a marker dragged, stretches only the audio between S and E (before, E jumped onto a new marker and moved with the last one).",
+        "WARP: S E: STRETCH WITHOUT MARKERS: drag S or E and all the audio between them stretches. With markers, the piece next to S / E.",
+        "WARP: S E: TRIM KEEPS THE WARP: make the part longer and the new audio plays at the stretch of the piece next to it; the markers stay on their sounds. UNDO gives S and E back too.",
+        "LINK FIX: a NEW project (or a demo) starts with no pads linked; before, the links of the project before stayed on, without their colour. An emptied pad leaves its link too.",
+        "REC > CHOOSE PAD(S) (in place of SINGLE PAD, which recorded the whole mix when the pad was tapped on the real pads): first the pad of the take, then the pads to record (one, two or more, then DONE), then FREE / WITH A PAD / WITH THE SONG / WITH THE PATTERN. Only those pads go into the take.",
+        "MERGE has its menu: this pad WITH A PAD (as before) or WITH SILENCE (1 to 10 seconds after it, on the same pad too).",
+        "HELP mode explains CHOOSE PAD(S) and PHONE AUDIO.",
+        "LOOK & FEEL > BACKGROUND: your photo behind the pads and keys in place of the colour of the case (the theme stays as it is). MOVE: it drifts slowly behind everything (while playing, or always). SEE-THROUGH KEYS: the pads and keys let it show, KEYS OPACITY 10-100%, with a live preview. (LOAD CASE PHOTO moved here from THEMES, and now free for everyone.)"
+      ]
+    },
+    {
       "version": "0.9.11",
       "date": "2026-12-17",
       "lines": [
