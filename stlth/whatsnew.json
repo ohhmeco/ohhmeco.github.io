@@ -1,6 +1,34 @@
 {
   "updates": [
     {
+      "version": "0.9.15",
+      "date": "2026-12-18",
+      "lines": [
+        "HOME: the beat grid under the pad wave starts at the start of the sample, so it stays still while you move START and END (SAMPLE keeps it from START); no bar numbers.",
+        "Fix: the BACKGROUND settings (zoom, style, position, rotate, tile, see-through keys) came back to default when the app opened again.",
+        "BACKGROUND: ROTATE stops on the known angles (every 45 degrees) when you pass near them; new movements SPIN, SWAY and WHIRLPOOL (rings that turn more towards the middle).",
+        "WAVE VIEW, one choice per pad on the key of the toolbar (a tap = the next): REM (the default: the wave opens exactly as you left it, your zoom and place, also after closing the app), FIT (always its part, START to END), ALL (always the whole sample)."
+      ]
+    },
+    {
+      "version": "0.9.14",
+      "date": "2026-12-18",
+      "lines": [
+        "PHONE AUDIO: when Android's question gets no yes (it asks every time), ASK AGAIN puts it again at once, PHONE SETTINGS opens the page of STLTH. NO MIC INPUT with the microphone off: ALLOW, then the settings if Android does not ask any more.",
+        "Fix: opening the app, the wave of the pad showed a sliver of the start of its sample (silence) instead of its part (FIT).",
+        "LINK: a pad unlinked goes back to the default colour; when only one pad is left in a link it is unlinked too and gets its default colour back (2 or more still linked keep their colour).",
+        "HOME: the grid under the wave of a pad is in BEATS, as in SAMPLE: the project tempo from START, the bars numbered. A sound in time has its hits on the lines: put END two lines after and it loops.",
+        "LOOK & FEEL > BACKGROUND: POSITION X / Y (move the photo, two taps = middle), ROTATE (-180 to 180 degrees, still covering the screen), TILE (REPEAT / MIRROR the photo when it is smaller than the screen). SPEED is now 0-100% (0 = still)."
+      ]
+    },
+    {
+      "version": "0.9.13",
+      "date": "2026-12-17",
+      "lines": [
+        "LOOK & FEEL > BACKGROUND: ZOOM (25-300%: closer, or further away to see the whole photo; also when still), STYLE of the movement (DRIFT, SIDE TO SIDE, UP AND DOWN, CIRCLE, ZOOM IN OUT), SPEED (25-400%), and with MOVE: PLAYING, HOLD (it goes on after the sound) and EASE (soft start and slow-down); both 0 = strict. Every change shows at once. The preview box is gone: you see it on the background itself."
+      ]
+    },
+    {
       "version": "0.9.12",
       "date": "2026-12-17",
       "lines": [
