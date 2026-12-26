@@ -95,6 +95,29 @@
     if (choice === 'ok') { load(); return; }
     if (choice === 'no') return;
     const bar = document.getElementById('stlth-stats');
+    // the bar in the language of the browser (as the app picks its own): sentence, PRIVACY, NO
+    const T = {
+      it: ['STATISTICHE: GOOGLE ANALYTICS CONTA QUANTE PERSONE USANO STLTH WEB.', 'PRIVACY', 'NO'],
+      es: ['ESTADÍSTICAS: GOOGLE ANALYTICS CUENTA CUÁNTAS PERSONAS USAN STLTH WEB.', 'PRIVACIDAD', 'NO'],
+      pt: ['ESTATÍSTICAS: O GOOGLE ANALYTICS CONTA QUANTAS PESSOAS USAM O STLTH WEB.', 'PRIVACIDADE', 'NÃO'],
+      fr: ['STATISTIQUES : GOOGLE ANALYTICS COMPTE COMBIEN DE PERSONNES UTILISENT STLTH WEB.', 'CONFIDENTIALITÉ', 'NON'],
+      de: ['STATISTIK: GOOGLE ANALYTICS ZÄHLT, WIE VIELE MENSCHEN STLTH WEB NUTZEN.', 'DATENSCHUTZ', 'NEIN'],
+      ru: ['СТАТИСТИКА: GOOGLE ANALYTICS СЧИТАЕТ, СКОЛЬКО ЛЮДЕЙ ПОЛЬЗУЮТСЯ STLTH WEB.', 'КОНФИДЕНЦИАЛЬНОСТЬ', 'НЕТ'],
+      ar: ['الإحصاءات: يحسب GOOGLE ANALYTICS عدد الأشخاص الذين يستخدمون STLTH WEB.', 'الخصوصية', 'لا'],
+      zh: ['统计：GOOGLE ANALYTICS 统计有多少人使用 STLTH WEB。', '隐私', '不'],
+      ja: ['統計：GOOGLE ANALYTICS で STLTH WEB を使う人の数を数えます。', 'プライバシー', 'いいえ'],
+      ko: ['통계: GOOGLE ANALYTICS가 STLTH WEB 사용자 수를 셉니다.', '개인정보', '아니요']
+    };
+    const code = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
+    if (T[code]) {
+      const span = bar.querySelector('span'), link = span.querySelector('a');
+      span.textContent = T[code][0] + ' ';
+      link.textContent = T[code][1];
+      span.appendChild(link);
+      document.getElementById('stlth-stats-no').textContent = T[code][2];
+      bar.lang = code;
+      if (code === 'ar') bar.dir = 'rtl';
+    }
     const pick = function (c) {
       try { localStorage.setItem('stlth-stats', c); } catch (e) {}
       bar.style.display = 'none';
