@@ -1,0 +1,11 @@
+Real recordings layered into the STLTH sound packs. All of them are CC0 1.0 (public domain): free to use, change
+and give away, with no credit required. Credit given here anyway.
+
+- Osiris Piano (piano, mic A, no sustain)        https://github.com/sfzinstruments/Osiris_Piano            CC0-1.0
+- VS Chamber Orchestra Community Edition 2       https://github.com/sgossner/VSCO-2-CE                     CC0-1.0
+  (trumpet with harmon and straight mute, tambourine, congas, cowbell, claves, sleigh bells)
+  Recorded by Sam Gossner and Simon Dalzell, Versilian Studios.
+- D. Smolken's Double Bass (pizzicato)           https://github.com/sfzinstruments/dsmolken.double-bass    CC0-1.0
+- Karoryfer Shinyguitar (archtop, electric)      https://github.com/sfzinstruments/karoryfer.shinyguitar   CC0-1.0
+- Virtuosity Drums (Versilian x Karoryfer)       https://github.com/sfzinstruments/virtuosity_drums        CC0-1.0
+- Karoryfer The Hat With The Phat (hi-hats)      https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat  CC0-1.0
