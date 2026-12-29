@@ -1,6 +1,13 @@
 {
   "updates": [
     {
+      "version": "0.9.16",
+      "date": "2026-12-29",
+      "lines": [
+        "PHOTOS: the case photo, the HIDE picture and the screen GIF are chosen with Android's own picker: STLTH no longer asks for access to your photos."
+      ]
+    },
+    {
       "version": "0.9.15",
       "date": "2026-12-18",
       "lines": [
