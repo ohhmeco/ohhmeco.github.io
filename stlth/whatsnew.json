@@ -1,6 +1,20 @@
 {
   "updates": [
     {
+      "version": "0.9.17",
+      "date": "2026-12-31",
+      "lines": [
+        "LANGUAGES: STLTH in English, Spanish, Portuguese, French, German, Italian, Russian, Arabic, Chinese, Japanese and Korean. The first start asks yours; SETTINGS changes it any time.",
+        "VOICE PATTERNS: a new kind of pattern (V) for singing and rapping. REC asks what plays while you record: nothing, the song or one of your patterns; the take goes on past the end. CLEAN takes the noise away, ready sounds (NATURAL, POP, RAP...) in one tap, LYRICS above the wave. The sounds made of 3 effects or more come with PRO or SUB.",
+        "FOUR NEW EFFECTS for pads and mixer: FILTER (it moves in time), TUNER (your voice on the right notes, from a gentle help to the robot, with the needle of a tuner), DIRT (distortion) and VOCODER (a voice or a drum loop makes a synth speak).",
+        "SOUNDS: STORE > KITS > SOUNDS: 6 free packs of hits, notes and loops by style. Tap = hear it, USE = on a pad, KIT = 16 pads in one go.",
+        "VIDEO BACKGROUND: SETTINGS > LOOK & FEEL > BACKGROUND: your own video in a loop behind the pads, with looks (VHS, Super 8, old TV...), zoom and rotation.",
+        "MP3: export the song or a pattern as MP3 too.",
+        "MANUAL: SETTINGS > MANUAL opens a page made for the phone, in your language (before, a PDF that many phones did not show).",
+        "CLEAN in SAMPLE: takes hiss and hum away from a sound."
+      ]
+    },
+    {
       "version": "0.9.16",
       "date": "2026-12-29",
       "lines": [
