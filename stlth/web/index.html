@@ -35,7 +35,7 @@
       if ('serviceWorker' in navigator && window.isSecureContext && !sessionStorage.getItem('stlth-sw-reload')) {
         navigator.serviceWorker.register('sw.js').then(function (reg) {
           const reload = function () { sessionStorage.setItem('stlth-sw-reload', '1'); location.reload(); };
-          if (navigator.serviceWorker.controller) reload();
+          if (navigator.serviceWorker.controller || reg.active) reload();     // (reg.active: a forced reload goes round the worker, and it never "takes over" again)
           else navigator.serviceWorker.addEventListener('controllerchange', reload);
         }, function () { msg('This browser cannot run STLTH. Use a recent Chrome, Edge, Firefox or Safari.'); });
       } else {
@@ -64,6 +64,7 @@
     stlthTextField: document.getElementById('stlth-text'),
     print: function (t) { console.log(t); },
     printErr: function (t) { console.warn(t); },
+    locateFile: function (f, dir) { return dir + f + '?v=377014ab7d'; },      // (all the files of the same build)
     setStatus: function (t) {
       const m = /\((\d+(?:\.\d+)?)\/(\d+)\)/.exec(t || '');
       if (m && +m[2] > 0) document.getElementById('stlth-bar').style.width = Math.min(100, 100 * m[1] / m[2]) + '%';
@@ -131,7 +132,7 @@
 <script>
   if (!window.STLTH_BLOCKED) {
     const s = document.createElement('script');
-    s.src = 'stlth.js';
+    s.src = 'stlth.js?v=377014ab7d';
     document.body.appendChild(s);
   }
 </script>

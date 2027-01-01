@@ -959,8 +959,10 @@ necessary.  Here is a sample; alter the names:
 That's all there is to it!
 
 ======================================================================
-SOUND SHOPS: the violin, viola, cello, double bass and harp notes come from
+MUSICOPOLIS: the notes of the strings, harp, brass, flute, organ, upright
+piano, marimba, xylophone and glockenspiel and some of the drums come from
 VSCO 2 Community Edition (Versilian Studios; recorded by Sam Gossner and
 Simon Dalzell), CC0 1.0 (public domain). https://github.com/sgossner/VSCO-2-CE
-The other sounds: the STLTH sound packs (CC0 recordings listed there).
-======================================================================
+The piano: Osiris Piano; the guitar: Karoryfer Shinyguitar; the plucked double
+bass: D. Smolken's Double Bass; all CC0 1.0 (github.com/sfzinstruments).
+The other sounds: made for STLTH, or from the STLTH sound packs.
