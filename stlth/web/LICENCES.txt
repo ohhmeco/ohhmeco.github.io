@@ -957,3 +957,10 @@ necessary.  Here is a sample; alter the names:
   Ty Coon, President of Vice
 
 That's all there is to it!
+
+======================================================================
+SOUND SHOPS: the violin, viola, cello, double bass and harp notes come from
+VSCO 2 Community Edition (Versilian Studios; recorded by Sam Gossner and
+Simon Dalzell), CC0 1.0 (public domain). https://github.com/sgossner/VSCO-2-CE
+The other sounds: the STLTH sound packs (CC0 recordings listed there).
+======================================================================
