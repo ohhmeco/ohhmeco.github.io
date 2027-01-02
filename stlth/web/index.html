@@ -64,7 +64,7 @@
     stlthTextField: document.getElementById('stlth-text'),
     print: function (t) { console.log(t); },
     printErr: function (t) { console.warn(t); },
-    locateFile: function (f, dir) { return dir + f + '?v=216124d83c'; },      // (all the files of the same build)
+    locateFile: function (f, dir) { return dir + f + '?v=1bbf63d295'; },      // (all the files of the same build)
     setStatus: function (t) {
       const m = /\((\d+(?:\.\d+)?)\/(\d+)\)/.exec(t || '');
       if (m && +m[2] > 0) document.getElementById('stlth-bar').style.width = Math.min(100, 100 * m[1] / m[2]) + '%';
@@ -132,7 +132,7 @@
 <script>
   if (!window.STLTH_BLOCKED) {
     const s = document.createElement('script');
-    s.src = 'stlth.js?v=216124d83c';
+    s.src = 'stlth.js?v=1bbf63d295';
     document.body.appendChild(s);
   }
 </script>
